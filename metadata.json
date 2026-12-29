@@ -1,0 +1,6 @@
+{
+  "name": "Eyeball Creations",
+  "description": "Luxe digitaal atelier uit Zuid-Nederland — interactief ontwerp dat terugkijkt, met vloeiende bliktracking, mobiele gyroscoop en live regeneffecten.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
